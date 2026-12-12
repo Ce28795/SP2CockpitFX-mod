@@ -1,0 +1,17 @@
+name: Feature request / 功能建议
+description: Suggest an idea or improvement / 提出新功能或改进建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea / 想法
+      description: What would you like to see? / 想要什么效果？
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why / 使用场景
+      description: How would it improve the cockpit experience? / 在什么场景下有用？

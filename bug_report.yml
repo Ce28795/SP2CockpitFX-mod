@@ -1,0 +1,47 @@
+name: Bug report / 问题反馈
+description: Report a bug or crash / 反馈插件问题或崩溃
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please fill in the details below.
+        感谢反馈，请尽量填写完整信息。
+  - type: input
+    id: version
+    attributes:
+      label: Mod version / 插件版本
+      placeholder: "1.28.3"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game version / 游戏版本
+      placeholder: "SimplePlanes 2 Steam version"
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / 问题描述
+      description: Describe the bug and what you expected. / 描述现象和预期。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      placeholder: |
+        1. ...
+        2. ...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / 日志
+      description: Paste BepInEx\LogOutput.log or relevant lines. / 粘贴 BepInEx 日志相关部分。
+      render: text
+  - type: input
+    id: config
+    attributes:
+      label: Other plugins / 其它插件
+      placeholder: "Gravy Mod Menu, RWR, SP2 Weapon Limit..."
